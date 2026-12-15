@@ -4,6 +4,8 @@ BIL485 Derin Öğrenme dönem projesi · İstanbul Medeniyet Üniversitesi, Bilg
 
 **Ekip:** Yunus Emre Ekim · Yusuf Karali · Burak Eren Can
 
+**Belgeler:** [Teknik rapor](rapor/rapor.pdf) · [Sunum](sunum/sunum.pdf)
+
 Bir müşteri yorumu çoğu zaman tek bir duygu taşımaz: *"Ürün gerçekten çok kaliteli ama kargo tam 10 günde geldi, paketleme de berbattı."* Bu projede yorumun her boyutu (ürün, kargo, fiyat, paketleme...) için ayrı duygu tahmin eden bir sistem geliştirdik (aspect-based sentiment analysis, ABSA).
 
 **Görev:** `(yorum, boyut)` → `negatif · nötr · pozitif · yok`
@@ -83,7 +85,8 @@ notebooks/
   ABSA_Demo.ipynb           kayıtlı modellerle Gradio demosu
 figs/                       grafikler (EDA, loss/F1 eğrileri, karışıklık matrisleri, ...)
 results/                    sonuç tabloları ve zor örnek seti (CSV)
-sunum/                      sunum dosyası
+rapor/                      teknik rapor (PDF)
+sunum/                      sunum dosyası (PDF)
 requirements.txt
 ```
 
