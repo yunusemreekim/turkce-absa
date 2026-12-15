@@ -1,0 +1,7 @@
+flag,n,BiLSTM_acc,BERTurk_acc
+negation,470,0.6383,0.8383
+contrast,1725,0.4933,0.8052
+irony,124,0.6452,0.7258
+multi_aspect,3978,0.6224,0.8668
+none_sample,3350,0.7012,0.9582
+(etiketsiz/kolay),1323,0.6274,0.8171

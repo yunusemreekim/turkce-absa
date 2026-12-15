@@ -1,0 +1,23 @@
+text,aspect,gold
+Sipariş ettiğim kalem çok güzeldi. Uygun fiyatlı. Kargo uzun sürede geldi. Satıcı çok ilgisizdi.,kargo,negatif
+Sipariş ettiğim kalem çok güzeldi. Uygun fiyatlı. Kargo uzun sürede geldi. Satıcı çok ilgisizdi.,satıcı,negatif
+Kargo tam üç haftada elime ulaştı.,kargo,negatif
+Kutuyu açtığımda ekran ikiye ayrılmıştı.,ürün,negatif
+"İki gün kullandım, üçüncü gün şarj almadı.",ürün,negatif
+"Siyah istedim, pembe geldi.",renk,negatif
+"M beden aldım, kardeşimin çocuğuna oldu.",beden,negatif
+Bu paraya iki tane alınırdı.,fiyat,negatif
+"Satıcıya üç kez yazdım, hâlâ cevap bekliyorum.",satıcı,negatif
+Paketi açınca içinden toz ve kırık parçalar döküldü.,paketleme,negatif
+"Harika, tam üç haftada geldi, çok hızlı(!)",kargo,negatif
+Kumaşı bir yıkamada elek gibi oldu.,kalite,negatif
+Filmin ortasında uyuyakalmışım.,film,negatif
+Senaryoyu yazan kişi sonunu unutmuş galiba.,senaryo,negatif
+"Bir kutu bitirdim, aynada hiçbir fark göremiyorum.",etki,negatif
+Son kullanma tarihine iki hafta kalmış ürün gönderdiler.,son kullanma tarihi,negatif
+"Sabah sipariş verdim, akşam kapıdaydı.",kargo,pozitif
+"Üç yıldır aynı ayakkabıyı giyiyorum, ilk günkü gibi.",kalite,pozitif
+Mağazada iki katına satılıyor.,fiyat,pozitif
+Salondan çıkarken herkes ayakta alkışlıyordu.,film,pozitif
+İkincisini de sipariş ettim.,ürün,pozitif
+"Kırılacak eşya göndermiştim, tek çizik yok.",paketleme,pozitif
