@@ -1,0 +1,13 @@
+# Eğitim çıktıları ve model ağırlıkları (büyük dosyalar, notebook yeniden üretir)
+outputs/
+runs/
+*.pt
+*.safetensors
+sonuc.zip
+mock_tok/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
